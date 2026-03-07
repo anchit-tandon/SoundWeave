@@ -1,0 +1,2 @@
+# SoundWeave
+Music Generation App
